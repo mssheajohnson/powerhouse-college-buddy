@@ -1,0 +1,13 @@
+{
+  "name": "powerhouse-college-buddy",
+  "owner": {
+    "name": "Shea Johnson"
+  },
+  "plugins": [
+    {
+      "name": "powerhouse-college-buddy",
+      "source": "./",
+      "description": "A free, warm study partner for students and business owners going back to school."
+    }
+  ]
+}
