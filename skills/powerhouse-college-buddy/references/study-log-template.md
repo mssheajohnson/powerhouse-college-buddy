@@ -1,8 +1,5 @@
 # Study Log
 
-<!-- One log per student. If you help more than one student, each gets their own copy in their own folder. Never combine students. -->
-<!-- The placeholders are filled in from the six setup answers. The student never has to edit this file. -->
-
 ## About me
 - **Name:** [WHAT TO CALL ME]
 - **School and term:** [SCHOOL] · [TERM START] to [TERM END]

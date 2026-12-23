@@ -1,5 +1,6 @@
 {
   "name": "powerhouse-college-buddy",
+  "description": "Powerhouse College Buddy: a free study partner for adults (18+) going back to school.",
   "owner": {
     "name": "Shea Johnson"
   },
@@ -7,7 +8,7 @@
     {
       "name": "powerhouse-college-buddy",
       "source": "./",
-      "description": "A free, warm study partner for students and business owners going back to school."
+      "description": "A free, warm study partner for adults (18+) going back to school: business owners and adult students who want to use AI honestly."
     }
   ]
 }
