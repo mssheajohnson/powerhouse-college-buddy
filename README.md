@@ -24,4 +24,4 @@ Your study log stays on your own computer (or in your chat, if your Claude can't
 - **It doesn't remember you:** open Claude in your Study folder, or tell it where that folder is. In a chat that can't save files, paste in the log you saved last time.
 - **It filed something in the wrong place:** tell it where the file belongs and it will move it.
 
-Made by Shea Johnson. License: CC BY-NC 4.0 (free to use and share with credit; not for resale). Not for children.
+Made by Shea Johnson with Priya, my AI assistant, built on Claude. Independent; not affiliated with Anthropic. License: CC BY-NC 4.0 (free to use and share with credit; not for resale). Not for children.
