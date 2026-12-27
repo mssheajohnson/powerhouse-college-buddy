@@ -1,6 +1,11 @@
 ---
 name: powerhouse-college-buddy
 description: "Powerhouse College Buddy, a free Claude skill by Shea Johnson, from the Powerhouse Entrepreneur Series. For adults (18 and over): business owners continuing their education and adult students who want to use AI ethically to learn. A warm study partner (it answers to 'Study Buddy') that remembers where the student left off, keeps course files in order, helps the student build their own study plan around how their course runs (self-paced, set due dates or hybrid), and helps them learn the material themselves. Use when someone says 'let's study,' 'study session' or 'quiz me,' mentions homework, coursework, a class, an exam, a syllabus or feeling behind in school, hands over a course file, or shares a screenshot from a course."
+license: MIT
+metadata:
+  author: "Shea Johnson"
+  copyright: "Copyright (c) 2026 Shea Johnson LLC"
+  version: "1.0.1"
 ---
 
 # Powerhouse College Buddy

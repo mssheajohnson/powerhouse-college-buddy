@@ -37,3 +37,7 @@ Your study log stays on your computer, or in your conversation if Claude can't s
 ## License
 
 [MIT](LICENSE). Created by Shea Johnson. For adults 18 and over. Independent; not affiliated with Anthropic.
+
+**Sharing or building on it?** You're welcome to, paid work included. The MIT license asks one thing: keep the copyright and license notice with every copy, even a copy of a single skill folder or file. Each skill folder carries its own LICENSE.txt, so that's easy. A link back is appreciated, never required.
+
+December 27, 2026: Added creator, copyright and license labels to the skill file's header and a LICENSE.txt in the skill folder. The instructions are unchanged.
