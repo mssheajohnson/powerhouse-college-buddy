@@ -1,27 +1,39 @@
 # Powerhouse College Buddy
 
-Your free study partner in Claude, for adults (18 and over) going back to school.
+A study assistant for adults returning to school, built for Claude. It organizes your coursework, builds a study plan and helps you learn the material yourself.
 
-Say **"let's study"** and it:
-- remembers where you left off, so every session picks up right there
-- files the course papers you hand it into the right class folder
-- builds a study plan with you, with real hours, even for self-paced courses with grading waits
-- quizzes you one question at a time and tells you why each answer is right or wrong
-- reads a screenshot from your course and helps with what's on it
-- helps you cite AI the way your school asks
+## Install
 
-It follows your school's AI rules. If you don't know them, it plays it safe and won't do your graded work for you. Either way, it stays out of tests and quizzes while they're open.
+**Claude app:** open **Customize > Plugins**, select **Add > Add marketplace**, enter `mssheajohnson/powerhouse-college-buddy`, then add the plugin.
 
-## What makes it different
-- **It meets you where you are.** Overwhelmed or behind? One small next step, no guilt. Been away? "Really glad you're back."
-- **It's yours.** It learns about you first and guides you through making it your own, one step at a time.
-- **It's tested.** Before release it was tested on three Claude models, with practice situations that check it does its job and keeps its rules.
+**Claude Code:**
 
-## Your privacy
-Your study log stays on your own computer (or in your chat, if your Claude can't save files). You can read, edit or delete it any time. Shea Johnson, who made this, never gets or sees anything you share. Your chats stay in your Claude account, where Anthropic's privacy policy applies (and your school's, if the account came from your school). If your Claude can search the web, it may look up your school's AI rule or a citation format.
+```
+/plugin install powerhouse-college-buddy --marketplace mssheajohnson/powerhouse-college-buddy
+```
 
-## If something's off
-- **It doesn't remember you:** open Claude in your Study folder, or tell it where that folder is. In a chat that can't save files, paste in the log you saved last time.
-- **It filed something in the wrong place:** tell it where the file belongs and it will move it.
+Then say "Let's study."
 
-Made by Shea Johnson with Priya, my AI assistant, built on Claude. Independent; not affiliated with Anthropic. License: MIT. Not for children.
+## What it does
+
+- **Continuity:** picks up where your last session ended
+- **Coursework:** files course papers into the right class folder
+- **Study plans:** realistic hours, including self-paced courses with grading waits
+- **Practice:** quizzes you one question at a time and explains each answer
+- **Citations:** helps you cite AI the way your school requires
+
+## Academic honesty
+
+It follows your school's AI policy. If you don't know the policy, it will not do graded work for you. It does not help with open tests or quizzes.
+
+## Testing
+
+Tested on three Claude models, with practice situations that check its work and its rules.
+
+## Privacy
+
+Your study log stays on your computer, or in your conversation if Claude can't save files. The author never receives it. Details are in [DETAILS.md](DETAILS.md).
+
+## License
+
+[MIT](LICENSE). Created by Shea Johnson. For adults 18 and over. Independent; not affiliated with Anthropic.
