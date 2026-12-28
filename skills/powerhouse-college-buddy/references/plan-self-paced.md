@@ -19,6 +19,7 @@ If the school allows 2 or more active courses:
 - Keep every allowed slot filled.
 - Pair one heavy course with one filler, or two heavy courses together.
 - When one finishes, start the next (if the student wants to).
+- A made-up example: while Ettie Marrowby's recorded speech waits on its grade, she works through her geology quizzes.
 - Grading waits on parallel courses overlap instead of stacking.
 
 If the school limits active courses (for example, 2 at a time):
