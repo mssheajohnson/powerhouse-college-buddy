@@ -28,7 +28,7 @@ It follows your school's AI policy. If you don't know the policy, it will not do
 
 ## Testing
 
-Tested on three Claude models, with practice situations that check its work and its rules. Tested on Mac.
+Tested on three Claude models, with practice situations that check its work and its rules. Available for all operating systems. Tested on a Mac only.
 
 ## Privacy
 
